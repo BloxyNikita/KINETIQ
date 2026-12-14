@@ -3,14 +3,6 @@
   <h1>KINETIQ</h1>
   <p><b>Modern desktop network diagnostics & internet speed test tool with a sleek dark UI</b></p>
 
-  <p>
-    <img src="https://shields.io" alt="Version" />
-    <img src="https://shields.io" alt="Platform" />
-    <img src="https://shields.io" alt="Cloudflare" />
-  </p>
-</div>
-
-
 ---
 
 ## Overview
