@@ -27,9 +27,6 @@
 
 ## Interface
 
-> *Tip: Upload a screenshot of your app to `assets/screenshot.png` and uncomment the line below.*
-> `![Kinetiq Interface](assets/screenshot.png)`
-
 * **Eye-friendly Dark Theme:** Crafted with deep slate tones (`#0c101b`) and vibrant accents to reduce eye strain.
 * **High-Contrast Typography:** Oversized numeric readouts for instant readability.
 * **Borderless Window Design:** Custom minimalist title bar without bulky native OS frames.
@@ -37,7 +34,7 @@
 ## Installation & Usage
 
 1. Navigate to the **[Releases](../../releases)** section on the right side of this repository.
-2. Download the latest build (`Kinetiq_v1.0.exe`).
+2. Download the latest build (`KINETIQ.exe`).
 3. Run the executable to launch the app immediately.
 
 ## License
