@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/logo.png" alt="Kinetiq Logo" width="110" height="110" />
+  <img src="logo.png" alt="Kinetiq Logo" width="110" height="110" />
   <h1>KINETIQ</h1>
   <p><b>Modern desktop network diagnostics & internet speed test tool with a sleek dark UI</b></p>
 
